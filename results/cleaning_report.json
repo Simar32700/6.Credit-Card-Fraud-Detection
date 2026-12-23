@@ -1,0 +1,12 @@
+{
+  "original_rows": 284807,
+  "original_missing_cells": 0,
+  "missing_target_rows_removed": 0,
+  "duplicate_rows_removed": 1081,
+  "cleaned_rows": 283726,
+  "missing_feature_cells": 0,
+  "class_counts": {
+    "0": 283253,
+    "1": 473
+  }
+}

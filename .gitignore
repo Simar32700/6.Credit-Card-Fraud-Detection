@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.zip
+data/raw/*.csv
+data/processed/*.csv
+.env
+kaggle.json
